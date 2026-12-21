@@ -29,7 +29,7 @@ mdurl==0.1.2
 msgspec==0.22.0
 narwhals==2.27.1
 numba==0.67.0
-numcodecs==0.17.0
+numcodecs==0.17.1
 numpy==2.4.6
 nutpie==0.16.11
 obstore==0.11.1
